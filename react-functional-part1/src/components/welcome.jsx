@@ -7,7 +7,7 @@ export const Welcome = function(){
     function dec (){
         setCount(count - 1)
     }
-    function rest(){
+    function reset(){
         setCount(0)
     }
 
@@ -22,7 +22,7 @@ export const Welcome = function(){
         <button onClick={()=>setCount(count + 1)}>+</button>
         {/* External Function event binding */}
         <button onClick={dec}>-</button>
-        <button onClick={()=>rest()}>rest</button>
+        <button onClick={()=>reset()}>reset</button>
         <input type="text" onChange={(e)=>setinput1(e.target.value)}/>
         <p>Live preview {input1}</p>
         <input type="number" onChange={(e)=>numberinput(e)} />
