@@ -34,7 +34,7 @@ const CategoryCards = () => {
       <div className="parent-card-container">
         {data.map((value, index) => (
           <div key={index} className="child-card-container">
-            <img src={value.image} alt={value.image} />
+            <img src={value.image} alt={value.title} />
             <h5>{value.title}</h5>
           </div>
         ))}
