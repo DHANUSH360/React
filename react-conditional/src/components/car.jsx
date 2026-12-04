@@ -3,7 +3,7 @@ import { Component } from "react";
 export class Car extends Component {
     constructor(){
         super();
-        this.state = {carStarted: "stop"}
+        this.state = {carStarted: true}
     }
     startCar = () =>{
         this.setState({carStarted: true})
@@ -12,7 +12,7 @@ export class Car extends Component {
         this.setState({carStarted:false})
     }
     render(){
-        if(this.state.carStarted == "stop"){
+        if(this.state.carStarted){
             return <div>
                 <p> car started and moving on road </p>
                 <button onClick={this.stopCar}>stop</button>
