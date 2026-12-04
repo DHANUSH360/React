@@ -1,27 +1,51 @@
-import logoimg from "../assets/images/logo.png";
-import img1 from "../assets/images/ad-image-1.png";
-import video1 from "../assets/videos/file_example_MP4_640_3MG.mp4";
-import data from "../assets/data/fakedata.json"
+// import logoimg from "../assets/images/logo.png";
+// import img1 from "../assets/images/ad-image-1.png";
+// import data from "../assets/data/fakedata.json"
 
+
+// export const Media = () => {
+//     console.log(data)
+
+//   return (
+//     <>
+//       <p>media</p>
+//       <img src={logoimg} alt="logo" />
+//       <img src={img1} alt="logo" />
+//       <img src="user.png" alt="" />
+//       <img src="vite.svg" alt="" />
+//       <img src="product-thumb-1.png" alt="" />
+//      {data.map((element, index)=><div key={index}><p>{element.name} {element.class}</p></div>)}
+//     </>
+//   );
+// };
+
+import logoimg from "../images/logo.png";
+import img1 from "../images/ad-image-1.png";
+import userImg from "../images/user.png";
+import productThumb1 from "../images/product-thumb-1.png";
+import viteLogo from "../assets/vite.svg";
+import data from "../assets/data/fakedata.json";
 
 export const Media = () => {
-    console.log(data)
+  console.log(data);
 
   return (
     <>
       <p>media</p>
       <img src={logoimg} alt="logo" />
-      <img src={img1} alt="logo" />
-      <img src="user.png" alt="" />
-      <img src="vite.svg" alt="" />
-      <img src="product-thumb-1.png" alt="" />
-      <video controls>
-        <source src="sample_960x400_ocean_with_audio.3gp" />
-      </video>
-      <video controls>
-        <source src={video1} />
-      </video>
-     {data.map((element, index)=><div key={index}><p>{element.name} {element.class}</p></div>)}
+      <img src={img1} alt="ad image" />
+      <img src={userImg} alt="user" />
+      <img src={viteLogo} alt="vite" />
+      <img src={productThumb1} alt="product thumbnail" />
+
+      {Array.isArray(data) &&
+        data.map((element, index) => (
+          <div key={index}>
+            <p>
+              {element.name} {element.class}
+            </p>
+          </div>
+        ))}
     </>
   );
 };
