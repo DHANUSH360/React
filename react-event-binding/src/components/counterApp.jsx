@@ -3,7 +3,7 @@ import { Component } from "react";
 export class Counter extends Component {
     constructor(){
         super();
-        this.state = {count:1, textbox:"", print:"", num:""}
+        this.state = {count:0, textbox:"", print:"", num:""}
     }
     
     increment(){
@@ -17,8 +17,8 @@ export class Counter extends Component {
         this.setState({count:this.state.count - 1})
     }
 
-    rest(){
-        console.log("rest")
+    reset(){
+        console.log("reset")
         this.setState({count:0})
     }
 
@@ -42,12 +42,12 @@ export class Counter extends Component {
                 <p>Count {this.state.count}</p>
                 <button onClick={()=>this.increment()}>increment</button>
                 <button onClick={this.decrement}>decrement</button>
-                <button onClick={()=>this.rest()}>rest 0</button>
+                <button onClick={()=>this.reset()}>reset </button>
                 <div>
                 <input type="text"  onChange={(event)=>this.inputChange(event)}/>
                 <p>live preview {this.state.textbox} </p>
                 <button onClick={()=>this.getName()}>get username</button>
-                <li>user enter name {this.state.print}</li>
+                <li>user name is : {this.state.print}</li>
                 <input type="number" onChange={(event)=>this.changeNumber(event)} />
                 <p>number preview{this.state.num}</p>
                 </div>
