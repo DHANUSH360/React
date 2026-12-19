@@ -19,6 +19,5 @@ export const Product = () => {
         <p>{data.category}</p>
         {/* <p>{data.rating}</p> */}
     </div>
-
   )
 }
